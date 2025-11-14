@@ -6,10 +6,9 @@ import retrofit2.http.Query
 import java.util.Currency
 
 
-interface ApiService {
-    @GET("coins/market")
+interface ApiService{
+    @GET("coins/markets")
     suspend fun getCryptoList(
-        @Query("vs_currency") currency: String = "usd"
+        @Query("vs_currency")currency: String = "usd"
     ): List<Crypto>
 }
-
